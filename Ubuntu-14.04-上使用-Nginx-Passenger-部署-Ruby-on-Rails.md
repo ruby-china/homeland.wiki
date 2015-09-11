@@ -66,7 +66,8 @@ $ ruby -v
 
 [Passenger](https://www.phusionpassenger.com/) 是一个 app server，支持基于 Rack 框架的 Ruby app（包括 Rails）。Passenger 的特点是需要作为模块编译到 Nginx 中，优点是配置简单，不需要自己写启动脚本。
 
-安装 Passenger 最简单的方法是通过 apt 安装，首先导入 Passenger 的密钥（[官方文档](http://www.modrails.com/documentation/Users%20guide%20Nginx.html#install_on_debian_ubuntu)）：
+安装 Passenger 最简单的方法是通过 apt 安装，首先导入 Passenger 的密钥（[官方文档](
+https://www.phusionpassenger.com/library/install/nginx/install/oss/trusty)）：
 
 ```
 $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
