@@ -6,7 +6,7 @@
 
 建议使用5.5以上版本，npm 3会将node modules目录展平，可以避免文件夹名过长问题。
 
-## 下载并解压[集成安装包](http://pan.baidu.com/s/1hrdkEzy)，密码：yfhz
+## 下载并解压[集成安装包](http://pan.baidu.com/s/1kUsMQgv)，密码：7xlj
 
 此集成安装包由[Eric-Guo](https://ruby-china.org/topics/26191)维护，已经包括了几乎所有可以在Windows上跑的gems包，作为初始安装会较快。
 
