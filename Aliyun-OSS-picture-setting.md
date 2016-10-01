@@ -8,3 +8,5 @@
 ![](https://cloud.githubusercontent.com/assets/1131536/19014861/be96bb40-882a-11e6-990b-c8aff8043508.png)
 
 3. 完成（或继续补充。。）
+
+相应更改代码见[PR 765](https://github.com/ruby-china/ruby-china/pull/765)
