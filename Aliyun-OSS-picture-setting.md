@@ -5,5 +5,6 @@
 1. 在Bucket属性->防盗链中设置白名单。
 2. 启用图片处理，开启原图保护，然后新建下面5个样式：
 
+![](https://cloud.githubusercontent.com/assets/1131536/19014861/be96bb40-882a-11e6-990b-c8aff8043508.png)
 
 3. 完成（或继续补充。。）
