@@ -34,6 +34,7 @@
 - [[Capistrano]]
 - [[Mina]]
 - [[Docker]]
+- [[Aliyun OSS picture setting]]
 
 ## 开发环境
 
