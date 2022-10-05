@@ -1,4 +1,4 @@
-### [下载rubyinstaller 2.2.4](http://rubyinstaller.org/downloads/) 32位版
+### [下载rubyinstaller 2.2.4](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) 32位版
 
 请保持缺省目录，并且确保所有相关Rails程序运行在C盘，不要跨盘运行rails，因为unix/mac中没有盘符概念。
 
