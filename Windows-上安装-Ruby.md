@@ -1,4 +1,4 @@
-### [下载rubyinstaller 2.2.4](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip) 32位版
+### [下载rubyinstaller 2.2.4](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) 32位版
 
 请保持缺省目录，并且确保所有相关Rails程序运行在C盘，不要跨盘运行rails，因为unix/mac中没有盘符概念。
 
