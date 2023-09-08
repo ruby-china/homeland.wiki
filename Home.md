@@ -48,5 +48,5 @@
 
 - [[API]]
 - [Ruby ＆ Rails 风格指导 简体中文](http://stylesror.github.io/)
-- [Ruby on Rails Guides 简体中文](http://guides.ruby-china.org/)
+- [Ruby on Rails Guides 简体中文](https://ruby-china.github.io/rails-guides/)
 - [[书籍推荐]]
